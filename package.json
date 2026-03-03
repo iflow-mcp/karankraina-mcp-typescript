@@ -1,14 +1,14 @@
 {
-  "name": "mcp-fastify",
+  "name": "@iflow-mcp/karankraina-mcp-fastify",
   "version": "1.0.0",
   "description": "A robust template for building Model Context Protocol (MCP) servers using Node.js and the Fastify framework",
   "main": "build/src/index.js",
   "type": "module",
   "bin": {
-    "mcp-fastify": "./build/src/index.js"
+    "iflow-mcp_karankraina-mcp-fastify": "./build/src/stdio.js"
   },
   "scripts": {
-    "build": "tsc && chmod 755 build/src/index.js",
+    "build": "tsc && chmod 755 build/src/stdio.js && chmod 755 build/src/index.js",
     "start": "node build/src/index.js",
     "dev": "concurrently \"tsc --watch\" \"nodemon --watch build build/src/index.js\"",
     "test": "npm run build && tap --allow-incomplete-coverage 'build/tests/**/*.test.js'",
